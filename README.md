@@ -84,3 +84,7 @@ This project is licensed under the GNU General Public License v3.0 (or later) (s
 ## Contributing
 
 Contributions, bug reports, and feature requests are welcome. Please submit them via [GitHub Issues](https://github.com/LinkedEarth/Ammonyte/issues).
+
+## Acknowledgments
+
+The development of Ammonyte is currently supported by the National Science Foundation (NSF #2425885).
