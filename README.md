@@ -1,5 +1,5 @@
 [![PyPI version](https://badge.fury.io/py/ammonyte.svg)](https://badge.fury.io/py/ammonyte)
-[![PyPI](https://img.shields.io/badge/python-3.8+-yellow.svg)]()
+[![PyPI](https://img.shields.io/badge/python-3.12+-yellow.svg)]()
 [![license](https://img.shields.io/github/license/linkedearth/ammonyte.svg)](https://github.com/LinkedEarth/Ammonyte/blob/main/LICENSE)
 [![DOI](https://zenodo.org/badge/450291131.svg)](https://zenodo.org/badge/latestdoi/450291131)
 [![PyPI Downloads](https://static.pepy.tech/badge/ammonyte)](https://pepy.tech/projects/ammonyte)
@@ -29,7 +29,7 @@ pip install ammonyte
 It is recommended to install inside a dedicated environment:
 
 ```bash
-conda create -n ammonyte_env python=3.10
+conda create -n ammonyte_env python=3.12
 conda activate ammonyte_env
 pip install ammonyte
 ```
@@ -75,7 +75,7 @@ See the [releases page](https://github.com/LinkedEarth/Ammonyte/releases) for de
 
 If you use Ammonyte in your research, please cite it using the metadata in [`CITATION.cff`](CITATION.cff):
 
-> Niati, M., James, A., Emile-Geay, J., & Khider, D. (2026). Ammonyte: A Python Package for Multi-Method Detection of Transitions in Paleoclimate Time Series (v1.0.0). https://github.com/LinkedEarth/Ammonyte
+> Niati, M., James, A., Emile-Geay, J., & Khider, D. (2026). Ammonyte: A Python Package for Multi-Method Detection of Transitions in Paleoclimate Time Series (v0.0.9). https://github.com/LinkedEarth/Ammonyte
 
 ## License
 

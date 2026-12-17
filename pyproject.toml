@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ammonyte"
-version = "0.0.8"
+version = "0.0.9"
 description = "A Python Package for Multi-Method Detection of Transitions in Paleoclimate Time Series"
 readme = "README.md"
 license = {text = "GPL-3.0-or-later"}
@@ -14,7 +14,7 @@ authors = [
     {name = "Julien Emile-Geay", email = "julieneg@usc.edu"},
     {name = "Deborah Khider", email = "khider@usc.edu"},
 ]
-keywords = ["paleoclimate", "data analysis", "nonlinear", "recurrence analysis", "time series"]
+keywords = ["paleoclimate", "data analysis", "time series", "transition detection", "change-point detection", "statistical methods", "nonlinear", "recurrence analysis", "optimization-based methods"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
@@ -23,19 +23,19 @@ classifiers = [
     "Topic :: Scientific/Engineering",
     "Topic :: Scientific/Engineering :: Atmospheric Science",
 ]
-requires-python = ">=3.8"
+requires-python = ">=3.12"
 dependencies = [
-    "pyleoclim>=0.7.0",
-    "scipy>=1.7.1",
-    "numpy>=1.21.5",
-    "PyRQA>=8.0.0",
-    "scikit-learn>=1.2.1",
+    "pyleoclim>=1.2.1",
+    "scipy>=1.13.1",
+    "numpy>=1.26.4",
+    "PyRQA>=8.1.0",
+    "scikit-learn>=1.5.1",
     "matplotlib",
     "pandas",
     "tqdm",
     "tabulate",
     "seaborn",
-    "ruptures",
+    "ruptures>=1.1.10",
 ]
 
 [project.optional-dependencies]
@@ -48,6 +48,9 @@ Repository = "https://github.com/LinkedEarth/Ammonyte"
 
 [tool.setuptools.packages.find]
 include = ["ammonyte*"]
+
+[tool.setuptools.package-data]
+ammonyte = ["data/*.csv"]
 
 [tool.pytest.ini_options]
 testpaths = ["ammonyte/tests"]
