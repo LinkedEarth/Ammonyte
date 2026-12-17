@@ -5,17 +5,17 @@ sidebar: get-started
 
 ## Requirements
 
-Ammonyte requires Python ≥ 3.10.
+Ammonyte requires Python ≥ 3.12.
 
 ## Dependencies
 
 The following packages are installed automatically with Ammonyte:
 
 - `pyleoclim >= 1.2.1`
-- `scipy >= 1.15.3`
+- `scipy >= 1.13.1`
 - `numpy >= 1.26.4`
 - `PyRQA >= 8.1.0`
-- `scikit-learn >= 1.7.0`
+- `scikit-learn >= 1.5.1`
 - `ruptures >= 1.1.10`
 
 ## Install from PyPI
