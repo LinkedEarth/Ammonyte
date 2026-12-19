@@ -4,6 +4,10 @@
 [![DOI](https://zenodo.org/badge/450291131.svg)](https://zenodo.org/badge/latestdoi/450291131)
 [![PyPI Downloads](https://static.pepy.tech/badge/ammonyte)](https://pepy.tech/projects/ammonyte)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LinkedEarth/Ammonyte/main/docs/images/logo.png" alt="Ammonyte logo" width="300">
+</p>
+
 # Ammonyte
 
 A Python package for multi-method detection of transitions in paleoclimate time series. Developed by [Maryam Niati](https://orcid.org/0009-0001-1523-7989), [Alexander James](https://orcid.org/0000-0001-8561-3188), [Julien Emile-Geay](https://orcid.org/0000-0001-5920-4751), and [Deborah Khider](https://orcid.org/0000-0001-7501-8430) at the [University of Southern California](https://climdyn.usc.edu/).
