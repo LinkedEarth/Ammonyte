@@ -1566,11 +1566,18 @@
     ]
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ammonyte",
+    "section": "",
+    "text": "pip install git+https://github.com/LinkedEarth/Ammonyte.git"
+  },
+  {
     "objectID": "index.html#quick-install",
     "href": "index.html#quick-install",
     "title": "Ammonyte",
-    "section": "Quick install",
-    "text": "Quick install\npip install git+https://github.com/LinkedEarth/Ammonyte.git"
+    "section": "",
+    "text": "pip install git+https://github.com/LinkedEarth/Ammonyte.git"
   },
   {
     "objectID": "index.html#where-to-go-next",
