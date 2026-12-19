@@ -4,6 +4,8 @@ subtitle: "A Python package for multi-method detection of transitions in paleocl
 sidebar: Ammonyte
 ---
 
+![](images/logo.png){fig-alt="Ammonyte logo" fig-align="center" width="300px"}
+
 ## Quick install
 
 ```bash
