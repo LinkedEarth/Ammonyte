@@ -41,7 +41,8 @@ website:
   page-navigation: true
   navbar:
     title: false
-    # logo: thumbnails/logo.png
+    background: light
+    logo: images/logo-navbar.png
     logo-alt: "Ammonyte"
     left:
       - file: get-started/installation.qmd
